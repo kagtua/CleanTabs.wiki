@@ -1,0 +1,1 @@
+This extension doesn't collect any information.
